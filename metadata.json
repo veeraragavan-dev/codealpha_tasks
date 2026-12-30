@@ -1,0 +1,6 @@
+{
+  "name": "ShopEase – Online Shopping Store",
+  "description": "ShopEase is a modern, full-featured online shopping store offering electronics, mobiles, laptops, fashion, shoes, accessories, and home appliances with seamless checkout, order tracking, and store administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
